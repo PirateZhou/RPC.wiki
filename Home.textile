@@ -1,0 +1,21 @@
+Welcome to the RPC wiki!
+实现步骤
+
+三个角色
+
+* server 服务提供方
+* registry 服务注册方
+* client 服务调用方
+
+
+* server 服务提供方
+> 接口以及实现类
+> 实现类的代理
+
+* registry 服务注册方
+bq. 暴露服务
+
+
+
+
+
